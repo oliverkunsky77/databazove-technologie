@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: rpt_ratings_by_month
+    description: Vývoj počtu hodnotení v čase april 2000 - február 2003
+  - name: rpt_movie_ratings
+    description: Top 10 filmov s minimálne 100 hodnoteniami - priemer 1-5
+    columns:
+      - name: avg_rating
+        description: Priemer bez zaokrúhlenia na presné zoradenie filmov.
+  - name: rpt_ratings_by_age_group
+    description: Priemerné hodnotenie podľa veku (škála 1-5)
